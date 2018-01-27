@@ -13,3 +13,4 @@
 
 #####  Expected exceptions
 
+[[https://github.com/wachulski/nunit-migrator/blob/master/img/howto_anim_exceptions.gif|Migrating expected exceptions]]
