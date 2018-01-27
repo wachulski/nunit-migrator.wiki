@@ -1,13 +1,14 @@
 ### How to perform migration
 0. Ensure you have VS 2015 or higher with .NET 4.5 onboard.
-1. Install the nuget https://www.nuget.org/packages/NUnit.Migrator in your unit test projects.
-2. Compile and see errors/warnings that begin with NU2M- prefix.
-3. Each one has a squiggle with a light bulb - apply the code fix (examine the option for the entire solution).
-4. Repeat the procedure until no automatic fix is left. 
-5. Solve the rest (non-fixed) manually.
-6. Upgrade NUnit to V3.
-7. Compile and run unit tests.
-8. Remove the nuget from unit test projects.
+1. Upgrade NUnit v2 up to 2.6.4 in your unit test projects.
+2. Install the nuget https://www.nuget.org/packages/NUnit.Migrator in your unit test projects.
+3. Compile and see errors/warnings that begin with NU2M- prefix.
+4. Each one has a squiggle with a light bulb - apply the code fix (examine the option for the entire solution).
+5. Repeat the procedure until no automatic fix is left. 
+6. Solve the rest (non-fixed) manually.
+7. Upgrade NUnit to V3.
+8. Compile and run unit tests.
+9. Remove the nuget from unit test projects.
 
 ### Examples
 
